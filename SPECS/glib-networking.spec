@@ -2,7 +2,7 @@
 
 Name:           glib-networking
 Version:        2.36.2
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Networking support for GLib
 
 Group:          Development/Libraries
@@ -60,6 +60,12 @@ gio-querymodules-%{__isa_bits} %{_libdir}/gio/modules
 
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 2.36.2-3
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 2.36.2-2
+- Mass rebuild 2013-12-27
+
 * Mon May 13 2013 Matthias Clasen <mclasen@redhat.com> - 2.36.2-1
 - Update to 2.36.2
 
