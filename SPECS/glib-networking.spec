@@ -1,14 +1,14 @@
-%define glib2_version 2.35.8
+%define glib2_version 2.40.0
 
 Name:           glib-networking
-Version:        2.36.2
-Release:        3%{?dist}
+Version:        2.40.0
+Release:        1%{?dist}
 Summary:        Networking support for GLib
 
 Group:          Development/Libraries
 License:        LGPLv2+
 URL:            http://www.gnome.org
-Source:         http://download.gnome.org/sources/glib-networking/2.36/%{name}-%{version}.tar.xz
+Source:         http://download.gnome.org/sources/glib-networking/2.40/%{name}-%{version}.tar.xz
 
 BuildRequires:  glib2-devel >= %{glib2_version}
 BuildRequires:  libproxy-devel
@@ -60,6 +60,9 @@ gio-querymodules-%{__isa_bits} %{_libdir}/gio/modules
 
 
 %changelog
+* Wed Jul 23 2014 Dan Winship <danw@redhat.com> - 2.40.0-1
+- Update to 2.40.0
+
 * Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 2.36.2-3
 - Mass rebuild 2014-01-24
 
