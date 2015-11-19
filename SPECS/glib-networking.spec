@@ -1,14 +1,17 @@
-%define glib2_version 2.40.0
+%define glib2_version 2.42.0
 
 Name:           glib-networking
-Version:        2.40.0
+Version:        2.42.0
 Release:        1%{?dist}
 Summary:        Networking support for GLib
 
 Group:          Development/Libraries
 License:        LGPLv2+
 URL:            http://www.gnome.org
-Source:         http://download.gnome.org/sources/glib-networking/2.40/%{name}-%{version}.tar.xz
+Source:         http://download.gnome.org/sources/glib-networking/2.42/%{name}-%{version}.tar.xz
+
+Patch1:         0001-rh1177964-fallback-semantics.patch
+Patch2:         0002-rh1177964-priority-string.patch
 
 BuildRequires:  glib2-devel >= %{glib2_version}
 BuildRequires:  libproxy-devel
@@ -29,6 +32,8 @@ implementation.
 
 %prep
 %setup -q
+%patch1 -p1 -b .0001-rh1177964-fallback-semantics.patch
+%patch2 -p1 -b .0002-rh1177964-priority-string.patch
 
 
 %build
@@ -60,6 +65,10 @@ gio-querymodules-%{__isa_bits} %{_libdir}/gio/modules
 
 
 %changelog
+* Mon Apr 27 2015 Dan Winship <danw@redhat.com> - 2.42.0-1
+- Update to 2.42.0
+- Resolves: #1174447
+
 * Wed Jul 23 2014 Dan Winship <danw@redhat.com> - 2.40.0-1
 - Update to 2.40.0
 
