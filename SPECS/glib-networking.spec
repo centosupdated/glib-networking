@@ -8,8 +8,8 @@
 %endif
 
 Name:           glib-networking
-Version:        2.68.1
-Release:        3%{?dist}
+Version:        2.68.2
+Release:        1%{?dist}
 Summary:        Networking support for GLib
 
 License:        LGPLv2+
@@ -82,6 +82,10 @@ the functionality of the installed glib-networking package.
 %{_datadir}/installed-tests
 
 %changelog
+* Wed Sep 02 2021 Michael Catanzaro <mcatanzaro@redhat.com> - 2.68.2-1
+- Update to 2.68.2
+- Resolves: #1993765
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 2.68.1-3
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
