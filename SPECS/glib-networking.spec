@@ -8,7 +8,7 @@
 %endif
 
 Name:           glib-networking
-Version:        2.68.2
+Version:        2.68.3
 Release:        1%{?dist}
 Summary:        Networking support for GLib
 
@@ -82,7 +82,11 @@ the functionality of the installed glib-networking package.
 %{_datadir}/installed-tests
 
 %changelog
-* Wed Sep 02 2021 Michael Catanzaro <mcatanzaro@redhat.com> - 2.68.2-1
+* Mon Dec 06 2021 Michael Catanzaro <mcatanzaro@redhat.com> - 2.68.3-1
+- Update to 2.68.3
+- Resolves: #1947187
+
+* Thu Sep 02 2021 Michael Catanzaro <mcatanzaro@redhat.com> - 2.68.2-1
 - Update to 2.68.2
 - Resolves: #1993765
 
